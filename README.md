@@ -4,8 +4,8 @@ How can a two-wheeled robot steer around an obstacle without a camera? Our Ardui
 
 ## Videos
 
-- [Robot demonstration (1 min 57 s)](https://github.com/webiw5178/Arduino-Mobile-Robot/raw/refs/heads/main/videos/robot-demo.mp4) – Watch the robot manoeuvre, respond to its whiskers and follow a light source.
-- [Team presentation (4 min 40 s)](https://github.com/webiw5178/Arduino-Mobile-Robot/raw/refs/heads/main/videos/team-presentation.mp4) – Hear how we divided the work, tested the robot and solved problems together.
+- [Robot demonstration (1 min 57 s)](https://github.com/shabnam-ib/Arduino-Mobile-Robot/raw/refs/heads/main/videos/robot-demo.mp4) – Watch the robot manoeuvre, respond to its whiskers and follow a light source.
+- [Team presentation (4 min 40 s)](https://github.com/shabnam-ib/Arduino-Mobile-Robot/raw/refs/heads/main/videos/team-presentation.mp4) – Hear how we divided the work, tested the robot and solved problems together.
 
 Both links open MP4 files. Your browser may download them automatically.
 
@@ -26,7 +26,7 @@ I led a six-person university team over ten weeks. We shared the work of assembl
 
 ## How obstacle avoidance works
 
-[IR12.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/IR12.ino) sends 38 kHz infrared pulses and checks for reflections on each side. A low signal means the receiver detected a reflection. The program applies four fixed rules.
+[IR12.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/IR12.ino) sends 38 kHz infrared pulses and checks for reflections on each side. A low signal means the receiver detected a reflection. The program applies four fixed rules.
 
 | Obstacle detected | Robot response |
 | --- | --- |
@@ -58,10 +58,10 @@ The start-up tone uses pin 4.
 
 | File | Purpose |
 | --- | --- |
-| [IR.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/IR.ino) | Alternative obstacle avoidance sketch with the left and right servo pins swapped |
-| [arli.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/arli.ino) and [arwfsdli.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/arwfsdli.ino) | Sweep 38–42 kHz and print two relative proximity readings. Open the Serial Monitor at 9600 baud. The values are not distances in centimetres. |
-| [sketch_feb21agfgf.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/sketch_feb21agfgf.ino) | Test the left infrared sensor separately |
-| [moving_1st_version2fd.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/moving_1st_version2fd.ino) | Compare two light readings and adjust wheel speeds |
-| [moving_1st_version3kk.ino](https://github.com/webiw5178/Arduino-Mobile-Robot/blob/main/moving_1st_version3kk.ino) | Run four timed sequences of reversing and turning right |
+| [IR.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/IR.ino) | Alternative obstacle avoidance sketch with the left and right servo pins swapped |
+| [arli.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/arli.ino) and [arwfsdli.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/arwfsdli.ino) | Sweep 38–42 kHz and print two relative proximity readings. Open the Serial Monitor at 9600 baud. The values are not distances in centimetres. |
+| [sketch_feb21agfgf.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/sketch_feb21agfgf.ino) | Test the left infrared sensor separately |
+| [moving_1st_version2fd.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/moving_1st_version2fd.ino) | Compare two light readings and adjust wheel speeds |
+| [moving_1st_version3kk.ino](https://github.com/shabnam-ib/Arduino-Mobile-Robot/blob/main/moving_1st_version3kk.ino) | Run four timed sequences of reversing and turning right |
 
 The repository contains selected experiments from the project. The whisker challenge is documented above, but its sketch is absent from this collection.
